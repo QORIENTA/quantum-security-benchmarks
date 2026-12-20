@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="460" viewBox="0 0 940 460" role="img" aria-labelledby="title desc">
+  <title id="title">ML-KEM-768 storage margins at a 3,072-byte limit</title>
+  <desc id="desc">Raw · base, 8 B free. Raw · version 1, 4 B over. SPKI · base, 20 B over. SPKI · version 1, 32 B over. Negative values exceed the budget.</desc>
+  <rect width="940" height="460" rx="16" fill="#0a1b32"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#f4f8ff" font-size="18">
+    <text x="34" y="42" font-size="16" letter-spacing="2" fill="#75ecd0">QORIENTA   /   ML-KEM-768</text>
+    <text x="34" y="84" font-size="30" font-weight="bold">What fits in 3,072 bytes?</text>
+    <g fill="#bbd0ed" font-size="16">
+      <text x="34" y="122">Record</text>
+      <text x="220" y="122">Over budget</text>
+      <text x="620" y="122" text-anchor="end">Free</text>
+      <text x="684" y="122">Margin</text>
+      <text x="900" y="122" text-anchor="end">Total</text>
+    </g>
+    <path d="M220 136v241" stroke="#304761"/>
+    <text x="220" y="405" text-anchor="middle" fill="#c6d7ec">-32</text>
+    <path d="M300 136v241" stroke="#304761"/>
+    <text x="300" y="405" text-anchor="middle" fill="#c6d7ec">-24</text>
+    <path d="M380 136v241" stroke="#304761"/>
+    <text x="380" y="405" text-anchor="middle" fill="#c6d7ec">-16</text>
+    <path d="M460 136v241" stroke="#304761"/>
+    <text x="460" y="405" text-anchor="middle" fill="#c6d7ec">-8</text>
+    <path d="M540 136v241" stroke="#bcd1ed"/>
+    <text x="540" y="405" text-anchor="middle" fill="#c6d7ec">0</text>
+    <path d="M620 136v241" stroke="#304761"/>
+    <text x="620" y="405" text-anchor="middle" fill="#c6d7ec">+8</text>
+    <g transform="translate(0 164)">
+      <text x="34" y="6">Raw · base</text>
+      <rect x="540" y="-12" width="80" height="24" rx="3" fill="#75ecd0"/>
+      <text x="684" y="6" fill="#75ecd0" font-weight="bold">8 B free</text>
+      <text x="900" y="6" text-anchor="end">3,064 B</text>
+    </g>
+    <g transform="translate(0 226)">
+      <text x="34" y="6">Raw · version 1</text>
+      <rect x="500" y="-12" width="40" height="24" rx="3" fill="#ffb47e"/>
+      <text x="684" y="6" fill="#ffb47e" font-weight="bold">4 B over</text>
+      <text x="900" y="6" text-anchor="end">3,076 B</text>
+    </g>
+    <g transform="translate(0 288)">
+      <text x="34" y="6">SPKI · base</text>
+      <rect x="340" y="-12" width="200" height="24" rx="3" fill="#ffb47e"/>
+      <text x="684" y="6" fill="#ffb47e" font-weight="bold">20 B over</text>
+      <text x="900" y="6" text-anchor="end">3,092 B</text>
+    </g>
+    <g transform="translate(0 350)">
+      <text x="34" y="6">SPKI · version 1</text>
+      <rect x="220" y="-12" width="320" height="24" rx="3" fill="#ffb47e"/>
+      <text x="684" y="6" fill="#ffb47e" font-weight="bold">32 B over</text>
+      <text x="900" y="6" text-anchor="end">3,104 B</text>
+    </g>
+    <text x="34" y="437" fill="#bbd0ed" font-size="16">Margin in bytes = 3,072 − the size of the compact UTF-8 JSON record</text>
+  </g>
+</svg>

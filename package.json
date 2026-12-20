@@ -1,0 +1,16 @@
+{
+  "name": "quantum-security-benchmarks",
+  "version": "1.0.0",
+  "description": "Reproduce JSON storage sizes for synthetic ML-KEM records and measure the overhead of one version field.",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "benchmark": "node benchmark.mjs",
+    "generate": "node benchmark.mjs --write"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,14 @@
+# Limit tracked files to the public benchmark release.
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/package.json
+!/benchmark.mjs
+!/benchmark.test.mjs
+!/results.json
+!/results.csv
+!/headroom.svg
+!/.github/
+!/.github/workflows/
+!/.github/workflows/ci.yml

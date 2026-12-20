@@ -1,0 +1,7 @@
+variant,format,publicKeyBytes,ciphertextBytes,baseBytes,versionedBytes,addedBytes,limitBytes,baseRemainingBytes,versionedRemainingBytes,baseFits,versionedFits
+512,raw,800,768,2124,2136,12,3072,948,936,true,true
+512,spki,822,768,2152,2164,12,3072,920,908,true,true
+768,raw,1184,1088,3064,3076,12,3072,8,-4,true,false
+768,spki,1206,1088,3092,3104,12,3072,-20,-32,false,false
+1024,raw,1568,1568,4216,4228,12,3072,-1144,-1156,false,false
+1024,spki,1590,1568,4244,4256,12,3072,-1172,-1184,false,false
